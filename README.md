@@ -66,4 +66,16 @@ $ git commit -m "keep creating"
 
 `// end of transmission 👾`
 
+---
+
+## `> github_activity`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sybug-suraj&show_icons=true&include_all_commits=true&hide_border=false&bg_color=0D1117&title_color=BC8CFF&text_color=C9D1D9&icon_color=FF6B8A&border_color=30363D&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sybug-suraj&layout=compact&langs_count=6&hide_border=false&bg_color=0D1117&title_color=BC8CFF&text_color=C9D1D9&border_color=30363D" />
+
+</div>
+
 </div>
