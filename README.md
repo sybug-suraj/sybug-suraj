@@ -30,6 +30,16 @@ I'm Suraj — an aspiring developer and founder interested in building technolog
 |---|---|
 | **Sybug Ai assistant ** | automate the system and feel your emotion (on working) |
 | **MORAX GLITCH** | Indie game development |
+---
+
+### 🚀 Featured project
+
+**[Morax Glitch](https://github.com/sybug-suraj/morax-glitch)**: an open-source alien-dino endless runner in plain JavaScript.
+
+- 🎮 Red grid that shifts to a purple protocol at 1000 points
+- 🪙 Coin shop with unique characters and perks
+- ⚡ Phase dash, streak scoring, achievements and three themes
+- ▶️ **[Play it live](https://sybug-suraj.github.io/morax-glitch/)**
 
 ### `> tech_stack`
 
