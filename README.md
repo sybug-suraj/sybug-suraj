@@ -13,13 +13,13 @@ Building ideas into reality, one commit at a time.
 </div>
 
 ---
-
-### `> whoami`
-
 <p align="center">
   <img src="banner.png" alt="Hey, I'm Suraj" width="100%">
 </p>
 
+
+
+### `> whoami`
 I'm Suraj — an aspiring developer and founder interested in building technology that feels different.
 
 - 🧠 Exploring Artificial Intelligence and automation.
