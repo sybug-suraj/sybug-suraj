@@ -16,6 +16,10 @@ Building ideas into reality, one commit at a time.
 
 ### `> whoami`
 
+<p align="center">
+  <img src="banner.png" alt="Hey, I'm Suraj" width="100%">
+</p>
+
 I'm Suraj — an aspiring developer and founder interested in building technology that feels different.
 
 - 🧠 Exploring Artificial Intelligence and automation.
