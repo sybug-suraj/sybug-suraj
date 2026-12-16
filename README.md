@@ -44,17 +44,17 @@ I'm Suraj — an aspiring developer and founder interested in building technolog
 - 🪙 Coin shop with unique characters and perks
 - ⚡ Phase dash, streak scoring, achievements and three themes
 - ▶️ **[Play it live](https://sybug-suraj.github.io/morax-glitch/)**
+- 📂 **[View the code](https://github.com/sybug-suraj/morax-glitch)**
 
-### Galaxy Blaster
-A cyberpunk glitch-style jet shooter with 25 missions, boss fights and 6 fighter jets.
 
-▶ **[Play it live](https://sybug-suraj.github.io/galaxy-blaster/)** · 📂 **[View the code](https://github.com/sybug-suraj/galaxy-blaster)**
+**[Galaxy Blaster](https://github.com/sybug-suraj/Galaxy-Blaster): a cyberpunk jet shooter in plain JavaScript.
 
-## 🛠️ What I work with
+* 🎮 Red glitch theme that turns purple at 1000 points
+* 🪙 Coin hangar with six unique fighter jets
+* ⚡ Overdrive blast, combo scoring, boss fights and 25 missions
+* ▶️ [Play it live](https://sybug-suraj.github.io/Galaxy-Blaster/)
+* 📂 **[View the code](https://github.com/sybug-suraj/Galaxy-Blaster)**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### `> tech_stack`
 
